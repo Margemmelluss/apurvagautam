@@ -1,71 +1,17 @@
-# Durlabh Gautam — Personal Portfolio
+# Apurva Gautam’s portfolio
 
-A sleek, accessible, and performant personal portfolio built with vanilla HTML, CSS, and JavaScript. This repository hosts a lightweight one-page site with a smooth diagonal sticky hero, canvas-based starfield, interactive decorative elements, and tactile canvas effects (sand clearing + ripples).
+A static portfolio with three chapters. About is the homepage, Work lives at `/work/`, and Contact lives at `/contact/`. Each chapter has its own HTML document and shares the same stylesheet and navigation script.
 
----
+## Run locally
 
-## ✨ Live demo
-Visit the project :
-www.apurvagautam.me
+From the repository root:
 
----
-
-## 🚀 Features
-- Lightweight, framework-free (vanilla HTML/CSS/JS)
-- Canvas starfield and interactive particle bursts
-- Sand canvas with pointer-driven clearing and ripple effects
-- Six theme variants (cycle using the theme control)
-- Accessible: keyboard operable controls, ARIA labels, and reduced-motion support
-- Responsive and optimized for modern browsers
-
----
-
-## 🧭 Quick start
-Requirements:
-- Any modern browser
-- Optional: Node.js for local dev tooling
-
-Run locally:
-
-```bash
-# from the project root
-# Option A: quick static server (Python 3)
-python -m http.server 8000
-# then open http://localhost:8000 in your browser
-
-# Option B: use Live Server (VS Code extension) or any static server of your choice
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
----
+Open `http://127.0.0.1:8000/` in a browser. There is no build step.
 
-## 🛠 Development
-- Edit markup in `index.html`, styles in `style.css`, and interactive logic in `script.js`.
-- Canvas assets are automatically generated at runtime (starfield, sand texture, ripple rendering).
-- Keep `prefers-reduced-motion` in mind when adding animations for accessibility.
+Click or tap a chapter to open it. On desktop, you can also scroll directly over the chapter selector or focus a chapter link, use the arrow keys, and press Enter. Browsers that support cross-document view transitions animate chapter changes. The navigation also works without JavaScript, and the site respects reduced-motion settings.
 
-Tips:
-- Use `window.devicePixelRatio`-aware canvas sizes are already implemented for crisp rendering on high-DPI displays.
-- Theme state persists via `localStorage` (key: `themeIndex`).
-
----
-
-## ♿ Accessibility & performance
-- Reduced-motion handling is implemented (animations and effects are toned down or disabled if `prefers-reduced-motion: reduce`).
-- Animation updates use `requestAnimationFrame` and `transform`-based transitions to minimize layout thrashing.
-
----
-
-## 🤝 Contributing
-Contributions are welcome! If you'd like to contribute:
-1. Fork the repo
-2. Create a branch (e.g. `feature/new-theme`)
-3. Commit your changes and open a PR with a clear description
-
-Please keep changes small and focused; add tests or manual verification steps for visual changes.
-
----
-
-## ✉️ Contact
-Apurva Gautam: apurvagautam675@gmail.com   durlabhgautamapurva@newhorizon.edu.np  sculptbyte@gmail.com
-
-               +9779804479062
+Press Start 2P and Space Mono are hosted locally. Their licenses are in `assets/fonts/`.
