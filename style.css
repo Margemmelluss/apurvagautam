@@ -180,7 +180,7 @@ footer small { font: 1rem var(--pixel); color: var(--soft); }
   .timeline p { max-width: 40ch; }
   footer { flex-wrap: wrap; }
 }
-@media (max-width: 420px) {
+@media (max-width: 540px) {
   .nav { flex-wrap: wrap; gap: .4rem 1rem; padding-block: .8rem; }
   .nav-links { flex: 1 0 100%; justify-content: space-between; }
   .nav-links a { display: inline-flex; align-items: center; min-height: 2.25rem; }
@@ -194,3 +194,8 @@ footer small { font: 1rem var(--pixel); color: var(--soft); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .channel-note { padding: 1.2rem 1.3rem; color: var(--soft); }
+
+.work-card > img { display: block; width: 100%; height: auto; image-rendering: pixelated; border-bottom: 1px solid var(--edge); }
+.work-copy { padding: clamp(1.2rem, 2vw, 2rem); }
+.work-copy h2 { font: 2.1rem/1.1 var(--display); }
+.work-copy p { color: var(--soft); margin-block: .8rem 1.4rem; }
